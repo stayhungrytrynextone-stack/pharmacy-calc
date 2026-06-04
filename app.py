@@ -18,9 +18,9 @@ if st.button("計算する"):
     st.subheader("【計算結果】")
     st.write(f"処方総量: **{total_prescribed:.3f} g**")
     
-    # 3. 条件分岐（0.2g未満かどうかの判定）
-    if total_prescribed < 0.2:
-        st.error("⚠️ 最小秤量値(0.2g)未満です。10倍散を使用してください。")
+    # 3. 条件分岐（0.5g未満かどうかの判定）
+    if total_prescribed < 0.5:
+        st.error("⚠️ 最小秤量値(0.5g)未満です。10倍散を使用してください。")
         actual_drug = total_prescribed * 10
         st.write(f"・10倍散の必要量: **{actual_drug:.3f} g**")
     else:
